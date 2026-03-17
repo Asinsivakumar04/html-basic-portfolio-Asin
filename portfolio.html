@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Asin - Portfolio</title>
+
+    <style>
+    body {
+        margin: 0;
+        font-family: 'Poppins', sans-serif;
+        background: linear-gradient(135deg, #667eea, #764ba2);
+    }
+
+    .container {
+        width: 75%;
+        margin: 40px auto;
+        background: #fff;
+        padding: 30px;
+        border-radius: 20px;
+        box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+        animation: fadeIn 1s ease-in;
+    }
+
+    h1 {
+        text-align: center;
+        color: #5a4fcf;
+        font-size: 36px;
+    }
+
+    h2 {
+        border-left: 5px solid #764ba2;
+        padding-left: 10px;
+        color: #333;
+        margin-top: 25px;
+    }
+
+    p {
+        line-height: 1.7;
+    }
+
+    .profile {
+        display: block;
+        margin: 20px auto;
+        width: 180px;
+        height: 180px;
+        object-fit: cover;
+        border-radius: 50%;
+        border: 5px solid #764ba2;
+        transition: transform 0.3s;
+    }
+
+    .profile:hover {
+        transform: scale(1.1);
+    }
+
+    ul li, ol li {
+        margin: 8px 0;
+    }
+
+    table {
+        width: 100%;
+        border-collapse: collapse;
+        margin-top: 15px;
+    }
+
+    th {
+        background: #764ba2;
+        color: white;
+        padding: 10px;
+    }
+
+    td {
+        padding: 10px;
+        text-align: center;
+    }
+
+    tr:hover {
+        background: #f3f3f3;
+    }
+
+    a {
+        color: #764ba2;
+        font-weight: bold;
+    }
+
+    form {
+        margin-top: 15px;
+    }
+
+    input, textarea {
+        width: 100%;
+        padding: 10px;
+        margin-top: 8px;
+        border-radius: 8px;
+        border: 1px solid #ccc;
+    }
+
+    button {
+        margin-top: 10px;
+        background: linear-gradient(45deg, #667eea, #764ba2);
+        color: white;
+        padding: 10px;
+        border: none;
+        border-radius: 8px;
+        cursor: pointer;
+    }
+
+    button:hover {
+        opacity: 0.8;
+    }
+
+    @keyframes fadeIn {
+        from {opacity: 0; transform: translateY(20px);}
+        to {opacity: 1; transform: translateY(0);}
+    }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- Header -->
+    <h1>Asin</h1>
+    <p style="text-align:center;">
+        Hello, my name is Asin. I am currently learning Full Stack Development and Cloud Technologies.
+    </p>
+
+    <!-- ✅ IMAGE (IMPORTANT) -->
+    <img src="myphoto.jpg.jpeg" class="profile" alt="My Profile" width="200">
+
+    <!-- About -->
+    <h2>About Me</h2>
+    <p>
+        I am a student interested in software development. 
+        Currently, I am learning web development technologies like HTML, JavaScript, and Git. 
+        I enjoy building simple projects and improving my coding skills. 
+        My goal is to become a Full Stack Developer.
+    </p>
+
+    <!-- Skills -->
+    <h2>Skills</h2>
+    <ul>
+        <li>HTML</li>
+        <li>JavaScript</li>
+        <li>Git</li>
+        <li>Linux</li>
+        <li>SQL</li>
+    </ul>
+
+    <!-- Learning Goals -->
+    <h2>Learning Goals</h2>
+    <ol>
+        <li>CSS</li>
+        <li>React</li>
+        <li>Node.js</li>
+        <li>HTML</li>
+    </ol>
+
+    <!-- Projects -->
+    <h2>Projects</h2>
+    <table>
+        <tr>
+            <th>Project Name</th>
+            <th>Technology</th>
+            <th>Status</th>
+        </tr>
+        <tr>
+            <td>Portfolio Website</td>
+            <td>HTML</td>
+            <td>Completed</td>
+        </tr>
+        <tr>
+            <td>Todo App</td>
+            <td>JavaScript</td>
+            <td>In Progress</td>
+        </tr>
+        <tr>
+            <td>Login System</td>
+            <td>HTML & JS</td>
+            <td>Planned</td>
+        </tr>
+    </table>
+
+    <!-- Contact -->
+    <h2>Contact</h2>
+    <p>Email: asins2006@gmail.com</p>
+    <p>
+        GitHub: <a href="https://github.com/Asinsivakumar04" target="_blank">My GitHub</a>
+    </p>
+    <p>
+        LinkedIn: <a href="https://www.linkedin.com/in/asin-s-3629a72a7?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" target="_blank">My LinkedIn</a>
+    </p>
+
+    <!-- Contact Form -->
+    <h2>Contact Form</h2>
+    <form>
+        <label>Name:</label>
+        <input type="text" placeholder="Enter your name">
+
+        <label>Email:</label>
+        <input type="email" placeholder="Enter your email">
+
+        <label>Message:</label>
+        <textarea placeholder="Enter your message"></textarea>
+
+        <button type="submit">Submit</button>
+    </form>
+
+</div>
+
+</body>
+</html>
